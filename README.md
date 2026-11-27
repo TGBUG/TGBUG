@@ -22,6 +22,7 @@
 ## 💻 正在开发的项目 *(长期维护)*
 - [NekoTodo](https://github.com/TGBUG/NekoTodo) ![Last Updated](https://img.shields.io/github/last-commit/TGBUG/NekoTodo?style=for-the-badge&label=最后更新&color=blue&logo=github)
 - [SimpleProbe](https://github.com/TGBUG/SimpleProbe) ![Last Updated](https://img.shields.io/github/last-commit/TGBUG/SimpleProbe?style=for-the-badge&label=最后更新&color=blue&logo=github)
+- [GitHub-OpenList-Sync](https://github.com/TGBUG/GitHub-OpenList-Sync) ![Last Updated](https://img.shields.io/github/last-commit/TGBUG/GitHub-OpenList-Sync?style=for-the-badge&label=最后更新&color=blue&logo=github)
 
 ---
 
